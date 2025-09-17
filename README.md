@@ -270,3 +270,5 @@ Streamlit demo: webcam/upload → live classification, per-frame flags, and expo
 Explainability: highlight suspicious regions (texture/reflectance) with Grad-CAM-like maps (if using CNN)
 
 Productionization: FastAPI endpoint, model persistence (joblib/ONNX), simple auth, and logging
+Author
+SAGNIK PATRA
