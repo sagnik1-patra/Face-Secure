@@ -1,0 +1,21 @@
+{
+  "input": "C:\\Users\\sagni\\Downloads\\Face Secure\\archive (1)\\files\\silicone\\6.mp4",
+  "prediction": "mask",
+  "class_id": 6,
+  "confidence": 0.2483,
+  "topk": [
+    {
+      "label": "mask",
+      "prob": 0.2483
+    },
+    {
+      "label": "silicone",
+      "prob": 0.2321
+    },
+    {
+      "label": "real",
+      "prob": 0.2238
+    }
+  ],
+  "saved_media": "C:\\Users\\sagni\\Downloads\\Face Secure\\facesecure_pred_preview.gif"
+}

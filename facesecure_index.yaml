@@ -1,0 +1,36 @@
+total_items: 68
+train_items: 54
+val_items: 14
+by_label:
+  silicone: 10
+  monitor: 10
+  outline: 9
+  print: 10
+  print_cut: 10
+  real: 10
+  mask: 9
+features:
+  image_lbp_dim: 10
+  video_lbp_agg_dim: 20
+  final_X_dim: 20
+img_size:
+  width: 128
+  height: 128
+lbp:
+  P: 8
+  R: 1
+  method: uniform
+video_sampling:
+  frame_step: 8
+  max_frames: 40
+  min_frames_ok: 6
+split:
+  val_ratio: 0.2
+label_map:
+  silicone: 0
+  monitor: 1
+  outline: 2
+  print: 3
+  print_cut: 4
+  real: 5
+  mask: 6
